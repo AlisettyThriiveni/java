@@ -1,0 +1,263 @@
+DAY 1 – FUNDAMENTALS
+🔹 Markup
+
+Markup means structuring content using tags.
+Example: HTML
+
+🔹 Styling
+
+Styling means designing web pages (colors, layout).
+Example: CSS
+
+🔹 Scripting
+
+Scripting adds interactivity to webpages.
+Example: JavaScript
+
+🔹 Programming
+
+Writing logical instructions to solve problems using a language.
+
+🔹 Database
+
+Stores data permanently. Example: MySQL.
+
+🔹 Configuration
+
+Settings that control how software runs.
+
+🔹 Query & API
+
+Query → Request data from database.
+API → Allows communication between applications.
+
+ What is JavaScript?
+
+JavaScript is a high-level, dynamically typed programming language used to make web pages interactive.
+
+📍 Where does JavaScript run?
+
+In browser (Chrome, Firefox)
+
+On server using Node.js
+
+🔥 Important Interview Questions (Answered)
+1️⃣ Is JavaScript scripting or programming language?
+
+JavaScript is both a scripting language and a programming language because it supports logic, loops, functions, and OOP concepts.
+
+2️⃣ What is dynamically typed?
+
+In JavaScript, variable type is decided at runtime, not before execution.
+
+Example:
+
+let x = 10;
+x = "hello";
+3️⃣ What is weakly typed language?
+
+JavaScript automatically converts types when needed.
+
+Example:
+
+"5" + 2  // "52"
+4️⃣ Difference between readability and reliability?
+
+Readability → How easy code is to understand.
+Reliability → How correctly and consistently code works.
+
+5️⃣ What is synchronous in nature?
+
+JavaScript executes code line by line, one after another by default.
+
+6️⃣ What is Hoisting?
+
+Hoisting means variable and function declarations move to the top during execution.
+
+Example:
+
+console.log(a);
+var a = 5;
+7️⃣ What is TDZ (Temporal Dead Zone)?
+
+TDZ is the time between variable declaration and initialization where accessing let or const gives error.
+
+🔹 Keywords in JavaScript
+Keyword	Scope	Reassign	Redeclare
+var	Global/Function	Yes	Yes
+let	Block	Yes	No
+const	Block	No	No
+🔹 Data Types in JavaScript
+Primitive:
+
+String
+
+Number
+
+BigInt
+
+Boolean
+
+Undefined
+
+Null
+
+Symbol
+
+Non-Primitive:
+
+Object
+
+Array
+
+Function
+
+🔹 Operators
+
+Arithmetic → + - * / %
+Comparison → == === > <
+Logical → && || !
+Ternary → (condition) ? true : false
+
+💛 DAY 2 – Control Flow & Functions
+What is conditional statement?
+
+It is used to make decisions in code.
+Example: if, else, switch.
+
+What is function?
+
+A function is a reusable block of code.
+
+Syntax:
+
+function greet(){
+   console.log("Hello");
+}
+
+Arrow Function:
+
+const greet = () => console.log("Hello");
+🔥 For Loop Example
+for(let i=1; i<=5; i++){
+  console.log(i);
+}
+🔹 for-in vs for-of
+
+for-in → loops through object keys
+for-of → loops through array values
+
+Example:
+
+let arr = [10,20,30];
+
+for(let i in arr){
+   console.log(i); // index
+}
+
+for(let value of arr){
+   console.log(value); // value
+}
+🔥 Function Inside vs Outside
+
+If function is declared inside another function, it can be accessed only inside it (local scope).
+Outside function is globally accessible.
+
+💛 DAY 3 – Arrays & Objects
+What is Array?
+
+Array is collection of multiple values in single variable.
+
+Literal:
+let arr = [1,2,3];
+Constructor:
+let arr = new Array(1,2,3);
+Difference between Array Literal and Constructor?
+
+Literal is simple and recommended.
+Constructor uses new keyword.
+
+Can we modify var outside block?
+
+Yes. var has function scope, so it can change.
+
+🔥 Important Array Methods
+
+push() → add at end
+pop() → remove from end
+shift() → remove from start
+unshift() → add at start
+slice() → copy portion (no change original)
+splice() → add/remove elements
+map() → transform array
+filter() → filter elements
+reduce() → reduce to single value
+
+💛 DAY 4 – DOM & Events
+What is DOM?
+
+DOM (Document Object Model) represents HTML page as tree structure.
+
+alert vs prompt vs confirm
+
+alert → show message
+prompt → take input
+confirm → yes/no confirmation
+
+What is JSON?
+
+JSON is data format used to store and transfer data.
+
+stringify()
+
+Converts object → JSON string
+
+parse()
+
+Converts JSON string → object
+
+💛 Task 1 – Simple Login Form (HTML)
+<form>
+  <input type="text" placeholder="Username">
+  <input type="password" placeholder="Password">
+  <button>Login</button>
+</form>
+💛 Task 2 – Input Field with if & switch
+function checkAge(){
+  let age = document.getElementById("age").value;
+
+  if(age >= 18){
+     alert("Eligible");
+  } else {
+     alert("Not Eligible");
+  }
+}
+
+function checkDay(day){
+  switch(day){
+     case "Mon":
+        alert("Start of week");
+        break;
+     default:
+        alert("Normal day");
+  }
+}
+
+
+Advanced – TypeScript
+What is TypeScript?
+
+TypeScript is a superset of JavaScript that adds static typing.
+
+3 Main Parts:
+1️⃣ Language
+
+Provides type system and modern features.
+
+2️⃣ Compiler (tsc)
+
+Converts TypeScript → JavaScript.
+
+3️⃣ Language Service
+
+Provides autocomplete, error checking in VS Code.

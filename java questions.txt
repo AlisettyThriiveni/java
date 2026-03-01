@@ -1,0 +1,342 @@
+
+1.What is Java?
+
+Java is a high-level, object-oriented, platform-independent programming language.
+It follows the principle of “Write Once, Run Anywhere”.
+
+2, Who developed Java?
+
+Java was developed by James Gosling at Sun Microsystems in 1995.
+Now it is owned by Oracle Corporation.
+
+3 What are the main features of Java?
+
+Platform Independent
+
+Object-Oriented
+
+Secure
+
+Robust
+
+Multithreaded
+
+4 What is JVM?
+
+JVM (Java Virtual Machine) is an engine that runs Java bytecode.
+It makes Java platform-independent.
+
+5 What is JDK?
+
+JDK (Java Development Kit) is a software package used to develop Java applications.
+It includes JRE + development tools.
+
+6 What is JRE?
+
+JRE (Java Runtime Environment) is used to run Java programs.
+It contains JVM + libraries.
+
+7What is a class?
+
+A class is a blueprint or template to create objects.
+
+Example:
+
+class Student {
+    int id;
+}
+8 What is an object?
+
+An object is an instance of a class.
+It represents real-world entities.
+
+Example:
+
+Student s1 = new Student();
+9 What is OOP?
+
+OOP (Object-Oriented Programming) is a programming approach based on objects and classes.
+
+10 What are the 4 pillars of OOP?
+
+Encapsulation
+
+Abstraction
+
+Inheritance
+
+Polymorphism
+
+11 What is inheritance?
+
+Inheritance allows one class to acquire properties of another class using extends.
+
+12 What is polymorphism?
+
+Polymorphism means one method can perform multiple tasks.
+Example: Method overloading and overriding.
+
+13 What is encapsulation?
+
+Encapsulation means wrapping data and methods into a single unit (class).
+It is achieved using private variables and getters/setters.
+
+14What is abstraction?
+
+Abstraction means hiding implementation details and showing only functionality.
+Achieved using abstract class and interface.
+
+15 What is method overloading?
+
+Same method name with different parameters in the same class.
+
+16 What is method overriding?
+
+Redefining a parent class method in a child class.
+
+17 What is the difference between == and equals()?
+
+== compares memory reference.
+equals() compares content.
+
+18 What is a constructor?
+
+A constructor is a special method used to initialize objects.
+It has the same name as the class.
+
+18 What is static keyword?
+
+Static belongs to the class, not the object.
+It is shared among all objects.
+
+20 What is the main method in Java?
+public static void main(String[] args)
+
+It is the entry point of a Java program.
+1. What is OOPS?
+
+Answer:
+OOPS (Object-Oriented Programming System) is a programming paradigm based on objects and classes to organize code using real-world entities.
+
+2. What are the four pillars of OOPS?
+
+Encapsulation
+
+Abstraction
+
+Inheritance
+
+Polymorphism
+
+3. What is a class?
+
+A class is a blueprint used to create objects.
+It defines variables (state) and methods (behavior).
+
+4. What is an object?
+
+An object is an instance of a class.
+It occupies memory in the heap area.
+
+5. Difference between class and object?
+Class	Object
+Blueprint	Instance
+Logical entity	Physical entity
+No memory	Memory allocated
+6. How is memory allocated to objects?
+
+Memory is allocated in the heap using the new keyword.
+
+Example:
+
+Student s = new Student();
+7. What is lifecycle of an object?
+
+Creation → Memory allocation → Usage → Garbage Collection.
+
+🟡 2️⃣ ENCAPSULATION
+8. What is Encapsulation?
+
+Wrapping data and methods into a single unit (class).
+
+9. How do you achieve Encapsulation?
+
+Make variables private
+
+Provide getter and setter methods
+
+10. Why is encapsulation important?
+
+It protects data and improves security and maintainability.
+
+11. What is data hiding?
+
+Restricting direct access to variables using access modifiers.
+
+🟡 3️⃣ ABSTRACTION
+12. What is Abstraction?
+
+Hiding implementation details and showing only essential features.
+
+13. How is abstraction achieved?
+
+Abstract classes
+
+Interfaces
+
+14. Difference between abstraction and encapsulation?
+Abstraction	Encapsulation
+Hides implementation	Hides data
+Focuses on design	Focuses on security
+15. Can abstract class have constructors?
+
+Yes, abstract classes can have constructors.
+
+🟡 4️⃣ INHERITANCE
+16. What is inheritance?
+
+Mechanism where one class acquires properties of another using extends.
+
+17. What is IS-A relationship?
+
+Represents inheritance.
+Example: Dog IS-A Animal.
+
+18. Types of inheritance in Java?
+
+Single
+
+Multilevel
+
+Hierarchical
+
+Multiple (using interfaces only)
+
+19. Can constructors be inherited?
+
+No, constructors are not inherited.
+
+20. What is super keyword?
+
+Used to refer parent class constructor, method, or variable.
+
+🟡 5️⃣ POLYMORPHISM
+21. What is polymorphism?
+
+One method behaving differently in different situations.
+
+22. Types of polymorphism?
+
+Compile-time (Method Overloading)
+
+Runtime (Method Overriding)
+
+23. What is method overloading?
+
+Same method name with different parameters in same class.
+
+24. What is method overriding?
+
+Child class provides new implementation of parent method.
+
+25. What is dynamic method dispatch?
+
+Runtime mechanism where overridden method is decided at runtime.
+
+🟡 6️⃣ CONSTRUCTORS
+26. What is constructor?
+
+Special method used to initialize objects.
+
+27. Types of constructors?
+
+Default
+
+Parameterized
+
+28. What is constructor chaining?
+
+Calling one constructor from another using this() or super().
+
+29. Can constructor be private?
+
+Yes, used in Singleton design pattern.
+
+30. What happens if no constructor is defined?
+
+Compiler provides default constructor.
+
+🟡 7️⃣ ASSOCIATION, AGGREGATION & COMPOSITION
+31. What is Association?
+
+Relationship between two classes.
+
+Example: Teacher and Student.
+
+32. What is Aggregation?
+
+Weak HAS-A relationship.
+Child can exist independently.
+
+Example: Library and Books.
+
+33. What is Composition?
+
+Strong HAS-A relationship.
+Child cannot exist without parent.
+
+Example: House and Rooms.
+
+34. Difference between IS-A and HAS-A?
+
+IS-A → Inheritance
+HAS-A → Composition/Aggregation
+
+🟡 8️⃣ METHOD OVERLOADING VS OVERRIDING
+35. Difference?
+Overloading	Overriding
+Same class	Different class
+Compile-time	Runtime
+Parameters differ	Parameters same
+36. Can we overload by changing return type only?
+
+No.
+
+37. Can static methods be overridden?
+
+No, they are method hidden.
+
+38. What is covariant return type?
+
+Child class method can return subclass type.
+
+39. What happens if final method is overridden?
+
+Compile-time error.
+
+🔵 9️⃣ ADVANCED OOPS
+40. What is object cloning?
+
+Creating exact copy using clone() method.
+
+41. Difference between shallow copy and deep copy?
+
+Shallow copy → Copies reference
+Deep copy → Copies actual object
+
+42. What is tight coupling?
+
+Classes are highly dependent on each other.
+
+43. What is loose coupling?
+
+Classes are independent (using interfaces).
+
+44. What is immutable class?
+
+Class whose object state cannot be changed after creation.
+Example: String.
+
+45. What is Singleton class?
+
+Class that allows only one object creation.
